@@ -46,7 +46,7 @@ public class ChatConfig {
         PromptTemplate promptTemplate1 = new PromptTemplate(promptTemplate);
         return RetrievalAugmentationAdvisor.builder()
                 .documentRetriever(documentRetriever)   // from this implementaion the springAI understand you are using vector
-                .queryAugmenter(ContextualQueryAugmenter.builder()  //
+                .queryAugmenter(ContextualQueryAugmenter.builder()
                         .promptTemplate(promptTemplate1)
                         .allowEmptyContext(false)
                         .build())

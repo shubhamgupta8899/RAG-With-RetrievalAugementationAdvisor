@@ -16,7 +16,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 @RestController
-@RequestMapping("/api/web-rag")
+@RequestMapping("/api/rag")
 public class RagController {
 
     private ChatClient chatClient;
